@@ -1,0 +1,19 @@
+[project]
+name = "cancer-staging"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "gensim>=4.4.0",
+    "keras>=3.14.0",
+    "matplotlib>=3.10.9",
+    "nltk>=3.9.4",
+    "numpy>=2.4.4",
+    "pandas>=3.0.2",
+    "scikit-learn>=1.8.0",
+    "sense2vec>=2.0.2",
+    "spacy>=3.8.14",
+    "tensorflow>=2.21.0",
+    "transformers>=5.6.2",
+]
